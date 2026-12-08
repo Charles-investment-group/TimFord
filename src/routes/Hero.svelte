@@ -80,14 +80,137 @@ color: white;
 .hero-shell {
 position: relative;
 margin: 0px; 
+<<<<<<< HEAD
 overflow-x: hidden;
 }
+=======
+}
+
+
+.full_section {
+position: absolute;
+top: 0px;
+left: 0px;
+background-color: transparent;
+display: flex;
+flex-direction: column;
+gap: 0px;
+align-items: flex-start;
+justify-content: center;
+}
+
+.feature-grid {
+background-color: transparent;
+display: flex;
+width: 100vw;
+flex-wrap: wrap;
+}
+
+.featured {
+display: flex;
+flex-direction: column;
+min-width: 30vw;
+width: 30vw;
+max-width: 30vw;
+}
+
+
+	.feature-grid article h2 {
+		margin: 0 0 10px;
+	}
+
+	@property --border-angle {
+		syntax: "<angle>";
+		inherits: false;
+		initial-value: 0deg;
+	}
+
+	@keyframes revealUp {
+		from {
+			opacity: 0;
+			translate: 0 22px;
+		}
+		to {
+			opacity: 1;
+			translate: 0 0;
+		}
+	}
+
+	@keyframes borderOrbit {
+		to {
+			--border-angle: 360deg;
+		}
+	}
+
+	@keyframes sectionSweep {
+		from {
+			transform: translateX(-120%);
+		}
+		to {
+			transform: translateX(120%);
+		}
+	}
+
+	@media (max-width: 920px) {
+		.forge-section {
+			padding: 84px 18px 88px;
+		}
+
+		.feature-grid {
+			grid-template-columns: 1fr;
+		}
+
+		.feature-grid article {
+			min-height: auto;
+		}
+
+		.highlight-row {
+			align-items: stretch;
+			flex-direction: column;
+		}
+
+		.highlight-row span {
+			white-space: normal;
+		}
+	}
+
+	@media (max-width: 560px) {
+		.forge-section {
+			padding: 66px 14px 72px;
+		}
+
+		.feature-grid article {
+			padding: 22px;
+		}
+
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.forge-section,
+		.forge-section::before,
+		.forge-section::after,
+		.feature-grid article {
+			animation: none;
+			transition: none;
+		}
+
+		article:hover,
+		.highlight-row span:hover,
+		article:hover .icon {
+			transform: none;
+		}
+	}
+>>>>>>> 44280d116fea22d88f190b03839d8f72c608ffaa
 
 .container {
   width: 100vw;
   background: radial-gradient(circle at 23vw 25vh, blue 20%, white 30%, #000000 30%,#0B223E );
   overflow: hidden;
+<<<<<<< HEAD
   height: 200vh;
+=======
+  height: 100vh;;
+>>>>>>> 44280d116fea22d88f190b03839d8f72c608ffaa
   z-index: 1;
 }
 
