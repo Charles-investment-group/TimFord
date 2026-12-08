@@ -80,17 +80,27 @@ color: white;
 .hero-shell {
 position: relative;
 margin: 0px; 
+overflow-x: hidden;
 }
 
+.container {
+  width: 100vw;
+  background: radial-gradient(circle at 23vw 25vh, blue 20%, white 30%, #000000 30%,#0B223E );
+  overflow: hidden;
+  height: 200vh;
+  z-index: 1;
+}
 
 .full_section {
+width: calc(100vw - 10vw);
+padding: 10vh 5vw;
 position: absolute;
 top: 0px;
 left: 0px;
 background-color: transparent;
 display: flex;
 flex-direction: column;
-gap: 0px;
+gap: 0vh;
 align-items: flex-start;
 justify-content: center;
 }
@@ -98,16 +108,36 @@ justify-content: center;
 .feature-grid {
 background-color: transparent;
 display: flex;
-width: 100vw;
+width: calc(100vw - 2vw);
 flex-wrap: wrap;
+gap: 1vw;
 }
 
 .featured {
 display: flex;
 flex-direction: column;
-min-width: 30vw;
-width: 30vw;
-max-width: 30vw;
+min-width: calc(30% - 60px);
+width: calc(30% - 60px);
+max-width: calc(30% - 60px);
+background-color: rgba(0,0,0,0.9);
+padding: 20px 30px;
+border-radius: 10px;
+backdrop-filter: blur(10px);
+box-shadow: -2px 2px 10px rgba(0,0,0,0.5);
+border: 1px dotted grey;
+}
+
+.hero-content {
+width: calc(100%);
+height: 100vh;
+background-color: rgba(0,0,0,0);
+padding: 10vh 0px;
+border-radius: 10px;
+backdrop-filter: blur(0px);
+box-shadow: -2px 2px 10px rgba(0,0,0,0);
+border: 0px dotted grey;
+margin: 0vh 0px 0vh 0px;
+
 }
 
 
@@ -197,13 +227,7 @@ max-width: 30vw;
 		}
 	}
 
-.container {
-  width: 100%;
-  background: radial-gradient(circle at 23vw 25vh, blue 20%, white 30%, #000000 30%,#0B223E );
-  overflow: hidden;
-  height: 100vh;;
-  z-index: 1;
-}
+
 
 #stars {
   width: 1px;

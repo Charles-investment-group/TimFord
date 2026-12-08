@@ -1,0 +1,26 @@
+the website will be a business consoltation platform.
+we will be supplying the clients with all tools necessary for success.
+
+#the business will supply:
+//an AI chatbot that users can ask questions
+//custom prompts for users who may not be familiar with AI
+//a database where clients can save their progress
+//web templates and components for the clients
+//the ability for clients to use the WORKSHOP to AI code webpages and save them
+//we will also supply the ability for clients to call 
+for professional help but the AI chatbot should cover 90 percent of the work
+
+#todo
+//build hero
+//build pricing page
+//build workshop
+//build about page
+//build workshop about page
+//build login/sign up page
+//structure database
+//configure client pricing
+//build chat system
+//build export system so clients can export their finished projects
+
+
+
