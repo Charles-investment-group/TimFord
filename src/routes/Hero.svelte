@@ -43,7 +43,7 @@
 <div class="full_section">
 <section class="hero-content" aria-labelledby="hero-forge-heading">
   <p class="hero-eyebrow">Enhanced AI Technology</p>
-  <h1 id="hero-forge-heading">Introducing <br><span>Chlo.e</span></h1>
+  <h1 id="hero-forge-heading">Introducing <br><span>Chloe</span></h1>
   <p class="hero-summary">
   Build and scale your business 20x faster! <br>
   <strong>Chlo.e</strong> is your newest business partner, Agent, <em>and</em> <strong>Prompt Engineer</strong>. <br> Designed for speed and accuracy with support for over 70 langauges.
