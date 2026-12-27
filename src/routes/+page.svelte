@@ -1,24 +1,18 @@
 <script>
-    
-    import Header from './Header.svelte';
-    import Hero from './Hero.svelte';
-    import Pricing from './Pricing.svelte';
-    import Footer from './Footer.svelte';
-    export let data;
+import Header from "./Header.svelte";
+import Search from "./Search.svelte";
 </script>
 
-{#if data?.countries?.length}
-<ul>
-  {#each data.countries as country}
-    <li>{country.name}</li>
-  {/each}
-</ul>
-{/if}
 
 <main>
-    <Header />
-    <Hero  />
-    <Pricing />
-    <Footer />
+<Search />
+<Header />
 </main>
 
+
+<style>
+main {
+display: flex;
+}
+
+</style>

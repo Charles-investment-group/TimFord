@@ -1,11 +1,5 @@
-/* ---------------------------------------------------------------
-   Shared page backdrop.
-   Single source of truth for the site background so every section
-   sits on the same base, grid and glow.
-   --------------------------------------------------------------- */
-
 :root {
-	--bg-base: #0a1628;
+	--bg-base: #ffffff;
 	--bg-raised: #112040;
 	--brand: #1e6fd9;
 	--brand-light: #4a9fff;
