@@ -1,11 +1,58 @@
 <script>
+import {onMount} from "svelte";
+
+let text = $state("");
+const words = "Chloe Builds";
+
+onMount(()=>{
+let i = 0;
+let timer = null;
+let cancelled = false;
+let deleting = false;
+
+function type_text() {
+console.log("tick:", { i, char: words[i], text, cancelled });
+if (cancelled) return;
+if (!deleting) {
+  if (i <= words.length) {
+    text = words.slice(0,i);
+    i += 1;
+    timer = setTimeout(type_text, 120);
+  } 
+
+  else {
+    deleting = true;
+    timer = setTimeout(type_text, 3000);
+  }
+} else {
+if (i > 0) {
+  i -= 1;
+  text = words.slice(0,i);
+  timer = setTimeout(type_text, 70);
+} else { 
+  deleting = false;
+  timer = setTimeout(type_text, 400);
+
+}
+}
+}
+
+timer = setTimeout(type_text, 120);
+
+return () => {
+cancelled = true;
+clearTimeout(timer)
+};
+
+});
 
 </script>
 <main>
 <section>
 <div class="container">
-<span>Chloe</span>
-<span>Builds</span>
+<form>
+<input id="text_input" bind:value={text} />
+</form>
 </div>
 </section>
 </main>
@@ -27,13 +74,35 @@ padding: 20vh 5vw 0vh 5vw;
 
 }
 
+form {
+background-color: transparent;
+z-index: 100;
+display: flex;
+align-items: center;
+justify-content: center;
+flex: 1;
+min-width: 100%;
+}
+
+input {
+min-width: 0;
+text-align: center;
+flex: 1;
+background-color: transparent;
+border: none;
+outline: none;
+color: lightgrey;
+padding: 0px 30px;
+caret-color: orange;
+}
+
 section {
-width: 100%;
-height: 100%;
+flex: 1;
 background-color: rgba(0,0,0,1);
 border-radius: 50px;
 border: 3px solid black;
 overflow: hidden;
+box-shadow: -5px 5px 10px rgba(0,0,0,0.3);
 }
 
 .container::after {
@@ -50,13 +119,9 @@ overflow: hidden;
   );
   background-size: 3px 3px;
   border-radius: 0px;
+  flex: 1;
 }
 
-span {
-color: lightgray;
-z-index: 100;
-text-shadow: -4px 4px 5px rgba(0,0,0,0.5);
-}
 
 .container {
   display: flex;
@@ -64,7 +129,7 @@ text-shadow: -4px 4px 5px rgba(0,0,0,0.5);
   justify-content: center;
   gap: 1ch;
   position: relative;
-  width: 100%;
+  flex:1;
   height: 50vh;
   border-radius: 0px;
   --c: rgba(100,50,200,1);
@@ -226,4 +291,6 @@ text-shadow: -4px 4px 5px rgba(0,0,0,0.5);
       426.5px 6480px;
   }
 }
+
+
 </style>
