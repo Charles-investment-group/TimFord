@@ -18,25 +18,27 @@ import Details from "./Welcome.json";
 </main>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap');
+
 * {
 font-family: "Google Sans Code", monospace;
 }
 main {
 display: flex;
 background-color: white;
-height: 100vh;
+height: 100%;
 width: max-content;
-margin: 5vh 0vw 0vh 0vw;
+margin: 5vh 0vw;
 padding: 40px 70px;
 border-radius: 0px;
 overflow-x: scroll;
-gap: 2vw;
+gap: 20px;
 animation: scroll 30s linear infinite;
 }
 
 @keyframes scroll {
   from {
-    transform: translateX(0%);
+    transform: translateX(-1.1%);
   }
   to {
     transform: translateX(-50%);

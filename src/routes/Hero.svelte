@@ -1,4 +1,5 @@
 <script>
+import power_icon from "$lib/assets/lightning-svgrepo-com.svg";
 import {onMount} from "svelte";
 
 let text = $state("");
@@ -54,24 +55,62 @@ clearTimeout(timer)
 <input id="text_input" bind:value={text} />
 </form>
 </div>
+
 </section>
+<div class="powered_container">
+<img class="power_icon" src={ power_icon } alt="lighting icon" /> 
+<p>Powered by leading AI providers, including OpenAI, Google, Anthropic, and DeepSeek.</p>
+</div>
 </main>
 
 <style>
 
 @import url('https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap');
+
 * {
 font-family: "Bitcount Single", system-ui;
 font-size: 6rem;
 }
 
-main {
+p {
+font-size: 0.8rem;
+font-family: "Google Sans Code", monospace;
+color: black;
+}
+
+.power_icon {
+width: 1.2rem;
+height: 1.2rem;
+}
+
+.powered_container {
 display: flex;
 align-items: center;
 justify-content: center;
-padding: 20vh 5vw 0vh 5vw;
+gap: 10px;
+opacity: 0.5;
+border: 2px solid black;
+border-radius: 100px;
+padding: 0px 20px;
+position: absolute;
+bottom: 0px;
+right: 4vw;
+z-index: 200;
+height: 40px;
+}
 
+main {
+background-color: transparent;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding: 20vh 0vw 0vh 0vw;
+gap: 20px;
+position: relative;
+height: 100%;
 }
 
 form {
@@ -97,6 +136,8 @@ caret-color: orange;
 }
 
 section {
+width: 88vw;
+margin-bottom: 60px;
 flex: 1;
 background-color: rgba(0,0,0,1);
 border-radius: 50px;

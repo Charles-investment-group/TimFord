@@ -3,6 +3,7 @@ import Header from "./Header.svelte";
 import Search from "./Search.svelte";
 import Hero from "./Hero.svelte";
 import Welcome from "./Welcome.svelte";
+import Signup from "./Signup.svelte";
 </script>
 
 
@@ -11,6 +12,7 @@ import Welcome from "./Welcome.svelte";
 <section>
 <Hero />
 <Welcome />
+<Signup />
 </section>
 
 <style>
