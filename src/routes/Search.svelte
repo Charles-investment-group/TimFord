@@ -15,6 +15,10 @@ import search from '$lib/assets/search-5-svgrepo-com.svg';
 </search>
 
 <style>
+* {
+font-size: 1.2rem;
+}
+
 search {
 position: fixed;
 background-color: transparent;
@@ -23,9 +27,12 @@ height: 50px;
 display: flex;
 align-items: center;
 justify-content: center;
+z-index: 100;
+padding: 10px;
 }
 
 .search_img {
+padding-top: 2px;
 width: 2rem;
 height: 2rem;
 }
@@ -34,14 +41,18 @@ height: 2rem;
 display: flex;
 align-items: center;
 justify-content: center;
-border: 1px solid rgba(255,255,255,0.8);
-background-color: rgba(255,255,255,0.5);
+border: 1px solid rgba(255,255,255,0.7);
+background-color: rgba(255,255,255,0.7);
 gap: 5px;
+padding: 2px 10px;
+backdrop-filter: blur(5px);
+border-radius: 100px;
 }
 
 input {
 width: 30vw;
 outline: none;
 border: none;
+background-color: transparent;
 }
 </style>

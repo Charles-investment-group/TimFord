@@ -25,14 +25,20 @@ import docs from '$lib/assets/book-svgrepo-com.svg';
 </header>
 
 <style>
-header {
+* {
+z-index: 1000;
+} 
 
-background-color: rgba(0,0,0,0.05);
+header {
+background-color: #ececec;
 border-right: 1px solid rgba(0,0,0,0.2);
 width: 4vw;
 min-width: 20px;
+min-height: calc(100vh - 6vh);
 height: calc(100vh - 6vh);
 padding: 3vh 0%;
+z-index: 1000;
+position: fixed;
 }
 
 nav {
