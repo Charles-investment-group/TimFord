@@ -1,10 +1,28 @@
 [
   {
-    "Automate": "",
-    "Customize": "",
-    "Organize":"",
-    "Create": "",
-    "Save": "",
-    "Lead": ""
+    "title": "Automate",
+    "description": "Turn repeatable operations into one-click workflows while Chloe routes every step to the best AI—ChatGPT, Gemini, Claude, and more."
+  },
+  {
+    "title": "Customize",
+    "description": "Skip the blank page with searchable, proven prompts you can click, tweak, and tailor to your exact business in seconds."
+  },
+  {
+    "title": "Organize",
+    "description": "Keep prompts, outputs, and builds structured like a clean notebook inside a fast, versioned workspace."
+  },
+  {
+    "title": "Create",
+    "description": "Go from idea to custom web apps, internal tools, and UI components without wrestling scattered models or setups."
+  },
+  {
+    "title": "Save",
+    "description": "Build a living library of high-performing prompts, notebooks, and apps your team can deploy whenever needed."
+  },
+  {
+    "title": "Lead",
+    "description": "Launch custom apps, components, and automated playbooks that scale your operations and set your business apart."
   }
 ]
+
+

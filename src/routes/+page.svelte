@@ -16,6 +16,7 @@ import Welcome from "./Welcome.svelte";
 <style>
 section {
 margin-left: 4vw;
+overflow: hidden;
 }
 
 </style>
