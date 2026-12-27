@@ -41,13 +41,31 @@ height: 2rem;
 display: flex;
 align-items: center;
 justify-content: center;
-border: 1px solid rgba(255,255,255,0.7);
+border: 1px solid black;
 background-color: rgba(255,255,255,0.7);
 gap: 5px;
 padding: 2px 10px;
 backdrop-filter: blur(5px);
 border-radius: 100px;
 }
+
+.search_container:hover, .search_container:focus-within{
+animation: gradient_border 3s alternate infinite;
+}
+
+@keyframes gradient_border {
+0% {
+box-shadow: 0px 0px 200px blue;
+}
+50% {
+box-shadow: 0px 0px 200px indigo;
+}
+
+100% {
+box-shadow: 0px 0px 200px purple;
+}
+}
+
 
 input {
 width: 30vw;
