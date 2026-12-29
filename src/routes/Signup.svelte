@@ -5,7 +5,13 @@
 <main>
 
 <section>
-<!-- From Uiverse.io by MBerkayHamurcu --> 
+<div>
+<article>
+<h2>Signup Today</h2>
+<p>Signup to receive emails, and updates.</p>
+</article>
+</div>
+
 <form class="stackedForm">
   <ul class="wrapper">
     <li style="--i:4;">
@@ -31,9 +37,6 @@
     <button style="--i:1;"><span>Submit</span></button>
   </ul>
 </form>
-
-
-
 </section>
 
 
@@ -47,50 +50,66 @@ height: 60vh;
 display: flex;
 align-items: center;
 justify-content: center;
+margin: 50vh 0px 10vh 0px;
 }
 
 section {
-background-color: #eeeeee;
+background: linear-gradient(rgba(0,0,0,1));
 width: 88vw;
 height: 100%;
 border-radius: 50px;
 display: flex;
 align-items: center;
 justify-content: center;
-border: 1px solid lightgrey;
-box-shadow: -3px 3px 10px rgba(0,0,0,0.05);
+border: 2px solid black;
+box-shadow: -5px 5px 20px rgba(0,0,0,0.1);
+gap: 0vw;
 }
 
+div {
+flex: 1;
+background-color: transparent;
+height: 100%;
+position: relative;
+}
+
+article {
+position: absolute;
+top: 40px;
+left: 40px;
+color: white;
+}
+
+
+form {
+scale: 1;
+margin-top: 0px;
+flex: 1;
+background-color: transparent;
+height: 100%;
+position: relative;
+}
+
+ul {
+position: absolute;
+bottom: 80px;
+left: 180px;
+scale: 1.3;
+}
+
+
 .stackedForm {
-  --form-btn-color-3: #F9F1E5;
-  --form-btn-color-2: #0e1428;
-  --form-btn-color-1: #5E6F87;
-  --form-btn-color: #1C3651;
-  --form-btn-active-color: #0e1428;
+  --form-btn-color-3: #004170;
+  --form-btn-color-2: #309490;
+  --form-btn-color-1: #00c0a3;
+  --form-btn-color: #adc3b4;
+  --form-btn-color: #8cffbb;
+
+  --form-btn-active-color: lightgreen;
+  --form-accent-border: 5px solid black;
   --form-rotation: rotate3d(0, 1, 0, 180deg);
   --form-text-padding-left: 20px;
-}
 
-.stackedForm {
-  transform: var(--form-rotation);
-}
-
-.stackedForm .input,
-.stackedForm button {
-  width: 100%;
-  height: 40px;
-  position: relative;
-  padding: 0px;
-  border: 0.1px solid var(--form-btn-active-color);
-}
-
-.stackedForm button {
-  background: var(--form-btn-color);
-  border: none;
-}
-
-.stackedForm button span {
-  display: block;
   transform: var(--form-rotation);
 }
 
@@ -103,95 +122,255 @@ box-shadow: -3px 3px 10px rgba(0,0,0,0.05);
 .stackedForm button {
   position: relative;
   list-style: none;
-  width: 200px;
+  width: 238px;
+  height: 70px;
+  padding: 0;
+  border: none;
   z-index: var(--i);
   transition: 0.3s;
-  color: white;
+  color: navy;
+  
+}
+
+
+.stackedForm button {
+width: 254px;
 }
 
 .stackedForm .wrapper li::before,
 .stackedForm button::before {
   position: absolute;
   content: "";
-  background: var(--form-btn-color);
   top: 0;
-  left: -40px;
-  width: 40px;
-  height: 40px;
+  left: -65px;
+  width: 60px;
+  height: 70px;
   transform-origin: right;
   transform: skewY(45deg);
   transition: 0.3s;
+  border-left: var(--form-accent-border);
+  background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    #303030 1px,
+    #505050 2px
+  );
+
 }
 
 .stackedForm .wrapper li::after,
 .stackedForm button::after {
   position: absolute;
   content: "";
-  background: var(--form-btn-color);
-  width: 200px;
-  height: 40px;
-  top: -40px;
+  width: 254px;
+  height: 60px;
+  top: -65px;
   left: 0;
   transform-origin: bottom;
   transform: skewX(45deg);
   transition: 0.3s;
-}
+  border-right: var(--form-accent-border);
+  border-top: var(--form-accent-border);
 
-.stackedForm .wrapper li:nth-child(1)::after,
-.stackedForm .wrapper li:nth-child(1)::before {
-  background-color: var(--form-btn-color-3);
-}
-
-.stackedForm .wrapper li:nth-child(2)::after,
-.stackedForm .wrapper li:nth-child(2)::before {
-  background-color: var(--form-btn-color-2);
-}
-
-.stackedForm .wrapper li:nth-child(3)::after,
-.stackedForm .wrapper li:nth-child(3)::before {
-  background-color: var(--form-btn-color-1);
 }
 
 .stackedForm li .input {
   outline: none;
   border: none;
-  padding: 0;
-  padding-left: var(--form-text-padding-left);
-  width: calc(90%);
-  color: black;
+  border-left: var(--form-accent-border);
+  padding: 0 var(--form-text-padding-left);
+  width: 90%;
+  height: 70px;
+  color: #fffdd0;
   transform: var(--form-rotation);
+
 }
 
 .stackedForm li .input::placeholder {
-  color: black;
+  color: #dddddd;
 }
 
-.stackedForm li:nth-child(1) .input {
-  background: var(--form-btn-color-3);
-}
-
-.stackedForm li:nth-child(2) .input {
-  background: var(--form-btn-color-2);
-}
-
-.stackedForm li:nth-child(3) .input {
-  background: var(--form-btn-color-1);
-}
-
-.stackedForm li:nth-child(1) .input:focus {
+.stackedForm li .input:focus {
   outline: none;
-  border: 0px solid var(--form-btn-color-3);
+  border-top: none;
+  border-right: none;
+  border-bottom: none;
+  border-left: var(--form-accent-border);
 }
 
-.stackedForm li:nth-child(2) .input:focus {
-  outline: none;
-  border: 0px solid var(--form-btn-color-2);
+.stackedForm button {
+  background: var(--form-btn-color);
+  background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    #ffffff 1px,
+    var(--form-btn-color) 2px
+  );
 }
 
-li:nth-child(3) .input:focus {
-  outline: none;
-  border: 0px solid var(--form-btn-color-1);
+.stackedForm button::before {
+  background: var(--form-btn-color);
+  background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.2) 1px,
+    var(--form-btn-color) 2px
+  );
+
 }
+
+.stackedForm button::after {
+  background: var(--form-btn-color);
+  background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0) 1px,
+    var(--form-btn-color) 2px
+  );
+
+}
+
+.stackedForm button span {
+  display: block;
+  transform: var(--form-rotation);
+}
+
+.stackedForm .wrapper li:nth-child(1),
+.stackedForm .wrapper li:nth-child(1)::before,
+.stackedForm .wrapper li:nth-child(1)::after,
+.stackedForm .wrapper li:nth-child(1) .input {
+  background-color: var(--form-btn-color-3);
+  }
+
+.stackedForm .wrapper li:nth-child(2),
+.stackedForm .wrapper li:nth-child(2)::before,
+.stackedForm .wrapper li:nth-child(2)::after,
+.stackedForm .wrapper li:nth-child(2) .input {
+  background-color: var(--form-btn-color-2);
+}
+
+.stackedForm .wrapper li:nth-child(3),
+.stackedForm .wrapper li:nth-child(3)::before,
+.stackedForm .wrapper li:nth-child(3)::after,
+.stackedForm .wrapper li:nth-child(3) .input {
+  background-color: var(--form-btn-color-1);
+}
+
+
+.stackedForm .wrapper li:nth-child(1)::before {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.5) 1px,
+    var(--form-btn-color-3)  2px
+  );
+}
+
+
+.stackedForm .wrapper li:nth-child(1)::after {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.2) 1px,
+    var(--form-btn-color-3)  2px
+  );
+}
+
+.stackedForm .wrapper li:nth-child(1) input {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    var(--form-btn-color-3)  1px,
+    rgba(255,255,255,0.1)  2px
+  );
+}
+
+
+.stackedForm .wrapper li:nth-child(2)::before {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.5) 1px,
+    var(--form-btn-color-2)  2px
+  );
+}
+
+
+.stackedForm .wrapper li:nth-child(2)::after {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.2) 1px,
+    var(--form-btn-color-2)  2px
+  );
+}
+
+.stackedForm .wrapper li:nth-child(2) input {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    var(--form-btn-color-2)  1px,
+    rgba(255,255,255,0.1)  2px
+  );
+}
+
+
+.stackedForm .wrapper li:nth-child(3)::before {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.5) 1px,
+    var(--form-btn-color-1)  2px
+  );
+}
+
+
+.stackedForm .wrapper li:nth-child(3)::after {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.2) 1px,
+    var(--form-btn-color-1)  2px
+  );
+}
+
+.stackedForm .wrapper li:nth-child(3) input {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    var(--form-btn-color-1)  1px,
+    rgba(255,255,255,0.1)  2px
+  );
+}
+
+.stackedForm .wrapper button::before {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.5) 1px,
+    var(--form-btn-color)  2px
+  );
+}
+
+
+.stackedForm .wrapper button::after {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.2) 1px,
+    var(--form-btn-color)  2px
+  );
+}
+
+.stackedForm .wrapper button {
+ background-size: 3px 3px;
+    background-image: radial-gradient(
+    circle at 0%,
+    rgba(0,0,0,0.05) 1px,
+    var(--form-btn-color)  2px
+  );
+}
+
 
 .stackedForm .wrapper li:hover,
 .stackedForm button:hover,
@@ -206,12 +385,11 @@ li:nth-child(3) .input:focus {
 .stackedForm button:focus,
 .stackedForm button:focus::before,
 .stackedForm button:focus::after {
-  background: var(--form-btn-active-color);
+  background-color: var(--form-btn-active-color);
 }
 
 .stackedForm button:active {
   transform: translateX(0px);
 }
-
 
 </style>

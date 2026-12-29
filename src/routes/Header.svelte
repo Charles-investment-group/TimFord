@@ -39,6 +39,7 @@ height: calc(100vh - 6vh);
 padding: 3vh 0%;
 z-index: 1000;
 position: fixed;
+box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
 }
 
 nav {
