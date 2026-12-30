@@ -21,4 +21,18 @@ margin-left: 4vw;
 overflow: hidden;
 }
 
+@media (max-width: 700px) {
+section {
+margin-left: 0vw;
+overflow: hidden;
+
+}
+
+
+}
+
+
+
+
+
 </style>

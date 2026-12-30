@@ -48,7 +48,22 @@ clearTimeout(timer)
 });
 
 </script>
-<main>
+<main class="desktop_hero">
+<section>
+<div class="container">
+<form>
+<input id="text_input" bind:value={text} />
+</form>
+</div>
+
+</section>
+<div class="powered_container">
+<img class="power_icon" src={ power_icon } alt="lighting icon" /> 
+<p>Powered by leading AI providers, including OpenAI, Google, Anthropic, and DeepSeek.</p>
+</div>
+</main>
+
+<main class="mobile_hero">
 <section>
 <div class="container">
 <form>
@@ -72,6 +87,10 @@ clearTimeout(timer)
 * {
 font-family: "Bitcount Single", system-ui;
 font-size: 6rem;
+}
+
+.mobile_hero {
+display: none;
 }
 
 p {
@@ -101,7 +120,7 @@ z-index: 200;
 height: 40px;
 }
 
-main {
+.desktop_hero {
 background-color: transparent;
 display: flex;
 flex-direction: column;
@@ -331,6 +350,116 @@ box-shadow: -5px 5px 10px rgba(0,0,0,0.3);
       278px 6375px,
       426.5px 6480px;
   }
+}
+
+
+@media (max-width: 700px) {
+
+
+.desktop_hero {
+display: none;
+}
+
+* {
+font-family: "Bitcount Single", system-ui;
+font-size: 3rem;
+}
+
+p {
+font-size: 0.8rem;
+font-family: "Google Sans Code", monospace;
+color: black;
+}
+
+.power_icon {
+width: 1.2rem;
+height: 1.2rem;
+}
+
+.powered_container {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 15px;
+opacity: 0.4;
+border: 0px solid black;
+border-radius: 100px;
+padding: 0px 0px;
+position: absolute;
+bottom: -20px;
+left: 6vw;
+z-index: 200;
+height: 40px;
+width: 90vw;
+}
+
+.mobile_hero {
+background-color: transparent;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding: 0vh 0vw 0vh 0vw;
+gap: 20px;
+position: relative;
+height: 100%;
+}
+
+form {
+background-color: transparent;
+z-index: 100;
+display: flex;
+align-items: center;
+justify-content: center;
+flex: 1;
+min-width: 100%;
+}
+
+input {
+min-width: 0;
+text-align: center;
+flex: 1;
+background-color: transparent;
+border: none;
+outline: none;
+color: lightgrey;
+padding: 0px 30px;
+caret-color: orange;
+}
+
+section {
+width: 100%;
+margin-bottom: 60px;
+flex: 1;
+background-color: rgba(0,0,0,1);
+border-radius: 0px;
+border: 0px solid black;
+overflow: hidden;
+box-shadow: -5px 5px 10px rgba(0,0,0,0.3);
+}
+
+.container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  backdrop-filter: blur(3em) brightness(20);
+  background-image: radial-gradient(
+    circle at 0% 10%,
+    #000 0,
+    #0000 2px,
+    hsl(0 0 0%) 2px
+  );
+  background-size: 3px 3px;
+  border-radius: 0px;
+  flex: 1;
+}
+
+.container {
+height: 30vh;
+
+}
+
 }
 
 

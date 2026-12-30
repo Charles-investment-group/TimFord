@@ -73,4 +73,15 @@ outline: none;
 border: none;
 background-color: transparent;
 }
+
+
+@media (max-width: 700px) {
+* {
+display: none;
+}
+
+}
+
+
+
 </style>

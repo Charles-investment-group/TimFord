@@ -8,8 +8,7 @@ import info from '$lib/assets/info-svgrepo-com.svg';
 import docs from '$lib/assets/book-svgrepo-com.svg';
 </script>
 
-
-<header>
+<header class="desktop_header">
 <nav>
 <a class="double_right" href="#"><img class="header_icons" src={ double_right_icon } alt="#" /></a>
 <div class="nav_links_container">
@@ -24,12 +23,27 @@ import docs from '$lib/assets/book-svgrepo-com.svg';
 </nav>
 </header>
 
+<header class="mobile_header">
+<nav>
+<a class="header_link" href="#"><img class="header_icons" src={ home_icon } alt="#" /></a>
+<a class="header_link" href="#"><img class="header_icons" src={ docs } alt="#" /></a>
+<a class="header_link" href="#"><img class="header_icons" src={ workshop } alt="#" /></a>
+<a class="header_link" href="#"><img class="header_icons" src={ shopping_icon } alt="#" /></a>
+<a class="header_link" href="#"><img class="header_icons" src={ info } alt="#" /></a>
+<a class="settings_icon" href="#"><img class="header_icons" src={ settings_icon } alt="#" /></a>
+</nav>
+</header>
+
 <style>
 * {
 z-index: 1000;
 } 
 
-header {
+.mobile_header {
+display: none;
+}
+
+.desktop_header {
 background-color: #ececec;
 border-right: 1px solid rgba(0,0,0,0.2);
 width: 4vw;
@@ -40,6 +54,7 @@ padding: 3vh 0%;
 z-index: 1000;
 position: fixed;
 box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+display: flex;
 }
 
 nav {
@@ -105,4 +120,102 @@ border-radius: 10px;
 .double_right:hover {
 opacity: 1;
 }
+
+
+@media (max-width: 700px) {
+.desktop_header {
+display: none;
+}
+
+.mobile_header {
+background-color: transparent;
+border-right: 1px solid rgba(0,0,0,0.2);
+width: 100vw;
+min-width: 100%;
+min-height: calc(20px);
+height: calc(50px);
+padding: 20px 0px;
+z-index: 1000;
+position: fixed;
+bottom: 0px;
+box-shadow: none;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+nav {
+height: 100%;
+width: 80vw;
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-between;
+background-color: rgba(255,255,255,0.8);
+backdrop-filter: blur(10px);
+padding: 5px 20px;
+border-radius: 20px;
+border: 1px solid black;
+box-shadow: 0px 3px 10px rgba(0,0,0,0.05);
+}
+
+.nav_links_container {
+height: 100%;
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: flex-start;
+gap: 0vh;
+
+}
+
+.header_icons {
+width: 2.1rem;
+height: 2.1rem;
+padding: 1px;
+}
+
+.header_link:hover .header_icons {
+background-color: white;
+border-radius: 10px;
+padding: 1px;
+aspect-ratio: 1/1;
+filter: invert();
+opacity: 1;
+}
+
+.double_right {
+margin-bottom: 10vh;
+opacity: 0.6;
+}
+
+.double_right .header_icons {
+width: 1.5rem;
+height: 1.5rem;
+
+}
+
+.settings_icon .header_icons {
+opacity: 1;
+background-color: rgba(0,0,0,0.08);
+aspect-ratio: 1/1;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+}
+
+.settings_icon:hover {
+filter: invert();
+background-color: white;
+border-radius: 10px;
+}
+
+.double_right:hover {
+opacity: 1;
+}
+
+}
+
+
 </style>
