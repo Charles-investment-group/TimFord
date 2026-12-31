@@ -55,6 +55,8 @@ z-index: 1000;
 position: fixed;
 box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
 display: flex;
+align-items: center;
+justify-content: center;
 }
 
 nav {
