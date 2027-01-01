@@ -33,7 +33,7 @@ padding: 40px 70px;
 border-radius: 0px;
 overflow-x: scroll;
 gap: 20px;
-animation: scroll 30s linear infinite;
+animation: scroll 60s linear infinite;
 }
 
 @keyframes scroll {
@@ -45,8 +45,8 @@ animation: scroll 30s linear infinite;
   }
 }
 .welcome_details_container {
-border: 2px solid grey;
-box-shadow: -3px 3px 5px rgba(0,0,0,0.1);
+border: 1px solid silver;
+box-shadow: -3px 3px 5px rgba(0,0,0,0);
 min-width: 300px;
 width: 30vw;
 min-height: 150px;
@@ -56,11 +56,11 @@ border-radius: 30px;
 }
 
 .container {
-  background-size: 3px 3px;
+  background-size: 2px 2px;
     background-image: radial-gradient(
     circle at 0%,
     #ffffff 1px,
-    #ececec 2px
+    #eeeeee 2px
   );
 }
 

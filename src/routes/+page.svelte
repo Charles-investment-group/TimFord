@@ -5,6 +5,7 @@ import Hero from "./Hero.svelte";
 import Welcome from "./Welcome.svelte";
 import Signup from "./Signup.svelte";
 import Workshop from "./Workshop.svelte";
+import Marvel from "./Footer.svelte";
 </script>
 
 
@@ -15,6 +16,7 @@ import Workshop from "./Workshop.svelte";
 <Welcome />
 <Workshop />
 <Signup />
+<Marvel />
 </section>
 
 <style>
