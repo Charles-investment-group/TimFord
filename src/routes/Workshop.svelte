@@ -127,9 +127,9 @@ color: rgba(0,0,0,0.7);
 .workshop_prompts {
 background-color: transparent;
 border-radius: 0px;
-padding: 50px 50px 0px 50px; 
-
-backdrop-filter: blur(10px);
+padding: 50px 0px 50px 0px; 
+border-bottom: 1px dotted #cccccc;
+margin: 0px 50px;
 }
 
 span {
@@ -154,6 +154,14 @@ max-height: 70vh;
 overflow-y: scroll;
 border: 1px dotted #cccccc;
 border-radius: 30px;
+scrollbar-width: none;
+-ms-overflow-style: none;
+backdrop-filter: blur(10px);
+
+}
+
+.workshop_prompts::-webkit-scrollbar {
+display: none;
 }
 
 #grid {

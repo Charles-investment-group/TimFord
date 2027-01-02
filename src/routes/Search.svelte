@@ -42,29 +42,21 @@ display: flex;
 align-items: center;
 justify-content: center;
 border: 1px solid black;
-background-color: rgba(255,255,255,0.7);
+background-color: alpha(from lightsalmon / 80%);
 gap: 5px;
 padding: 2px 10px;
 backdrop-filter: blur(5px);
 border-radius: 100px;
+transition: all 0.3s;
 }
 
-.search_container:hover, .search_container:focus-within{
-animation: gradient_border 3s alternate infinite;
+
+.search_container:hover, .search_container:focus-within {
+box-shadow: 0px 0px 500px silver;
+background-color: alpha(from lightsalmon / 100%);
+
 }
 
-@keyframes gradient_border {
-0% {
-box-shadow: 0px 0px 200px blue;
-}
-50% {
-box-shadow: 0px 0px 200px indigo;
-}
-
-100% {
-box-shadow: 0px 0px 200px purple;
-}
-}
 
 
 input {

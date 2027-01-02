@@ -6,13 +6,25 @@ import shopping_icon from '$lib/assets/shopping-bag-5-svgrepo-com.svg';
 import home_icon from '$lib/assets/home-6-svgrepo-com.svg';
 import info from '$lib/assets/info-svgrepo-com.svg';
 import docs from '$lib/assets/book-svgrepo-com.svg';
+
+let toggle = false;
+function toggle_switch() {
+toggle = !toggle;
+}
 </script>
 
-<header class="desktop_header">
+<header class="desktop_header" class:open={toggle}>
 <nav>
-<a class="double_right" href="#"><img class="header_icons" src={ double_right_icon } alt="#" /></a>
+<button 
+onclick={toggle_switch}
+class="double_right"><img class="header_icons" src={ double_right_icon } alt="#" /></button>
 <div class="nav_links_container">
-<a class="header_link" href="#"><img class="header_icons" src={ home_icon } alt="#" /></a>
+<a class="header_link" href="#">
+<img class="header_icons" src={ home_icon } alt="#" />
+{#if toggle}
+<p class="header_link_text">Home</p>
+{/if}
+</a>
 <a class="header_link" href="#"><img class="header_icons" src={ docs } alt="#" /></a>
 <a class="header_link" href="#"><img class="header_icons" src={ workshop } alt="#" /></a>
 <a class="header_link" href="#"><img class="header_icons" src={ shopping_icon } alt="#" /></a>
@@ -35,17 +47,27 @@ import docs from '$lib/assets/book-svgrepo-com.svg';
 </header>
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap');
+
 * {
+font-family: "Google Sans Code", monospace;
 z-index: 1000;
-} 
+font-size: clamp(1rem, 2vw, 3rem);
+}
 
 .mobile_header {
 display: none;
 }
 
 .desktop_header {
-background-color: #ececec;
-border-right: 1px solid rgba(0,0,0,0.2);
+background-size: 2px 2px;
+    background-image: radial-gradient(
+    circle at 0% 100%,
+    grey 1px,
+    #F4AB6A 0px
+  );
+
+border-right: 0px dotted rgba(0,0,0,0.1);
 width: 4vw;
 min-width: 20px;
 min-height: calc(100vh - 6vh);
@@ -53,10 +75,19 @@ height: calc(100vh - 6vh);
 padding: 3vh 0%;
 z-index: 1000;
 position: fixed;
-box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+box-shadow: 10px 0px 50px rgba(0,0,0,0.1);
 display: flex;
 align-items: center;
 justify-content: center;
+}
+
+.header_link_text {
+margin-top: 2.1ch;
+}
+
+.open {
+width: 30vw;
+
 }
 
 nav {
@@ -78,18 +109,28 @@ gap: 2vh;
 }
 
 .header_icons {
-width: 2.1rem;
-height: 2.1rem;
-padding: 1px;
+width: 2.4rem;
+height: 2.4rem;
+transition: all 0.3s linear;
+filter: invert();
+opacity: 0.7;
+}
+
+.header_link {
+display: flex;
+align-items: center;
+justify-content: center;
+text-decoration: none;
+gap: 5px;
+color: black;
 }
 
 .header_link:hover .header_icons {
-background-color: white;
-border-radius: 10px;
-padding: 1px;
+background-color: rgba(0,0,0,0);
+border-radius: 0px;
 aspect-ratio: 1/1;
-filter: invert();
 opacity: 1;
+filter: invert();
 }
 
 .double_right {

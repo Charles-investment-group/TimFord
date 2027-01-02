@@ -28,11 +28,11 @@ display: flex;
 background-color: white;
 height: 100%;
 width: max-content;
-margin: 5vh 0vw;
-padding: 40px 70px;
+margin: 0vh 0vw;
+padding: 30px 70px;
 border-radius: 0px;
 overflow-x: scroll;
-gap: 20px;
+gap: 30px;
 animation: scroll 60s linear infinite;
 }
 
@@ -45,14 +45,14 @@ animation: scroll 60s linear infinite;
   }
 }
 .welcome_details_container {
-border: 1px solid silver;
+border: 1px dotted silver;
 box-shadow: -3px 3px 5px rgba(0,0,0,0);
 min-width: 300px;
 width: 30vw;
 min-height: 150px;
 height: 30vh;
-padding: 20px;
-border-radius: 30px;
+padding: 0ch 3ch;
+border-radius: 20px;
 }
 
 .container {
@@ -63,6 +63,22 @@ border-radius: 30px;
     #eeeeee 2px
   );
 }
+
+h2 {
+opacity: 0.7;
+transition: all 0.3s linear;
+}
+
+p {
+opacity: 0.5;
+transition: all 0.3s linear;
+}
+
+.welcome_details_container:hover p,
+.welcome_details_container:hover h2 {
+opacity: 1;
+}
+
 
 
 </style>
